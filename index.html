@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio de Wilson</title>
+   <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-900 font-sans">
+
+  <!-- Cabeçalho -->
+  <header class="bg-blue-600 text-white p-6 shadow-md">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between">
+      <div class="text-center md:text-left mb-4 md:mb-0">
+        <h1 class="text-3xl font-bold">Portfólio de Wilson</h1>
+      </div>
+      <nav class="space-x-6 text-center">
+        <a href="#sobre" class="hover:text-gray-200">Sobre</a>
+        <a href="#habilidades" class="hover:text-gray-200">Habilidades</a>
+        <a href="#formacao" class="hover:text-gray-200">Formação</a>
+        <a href="#projetos" class="hover:text-gray-200">Projetos</a>
+        <a href="#contato" class="hover:text-gray-200">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Sobre Mim -->
+  <section id="sobre" class="max-w-6xl mx-auto py-16 px-4">
+    <h2 class="text-3xl font-semibold text-center mb-8">Sobre Mim</h2>
+    <div class="flex flex-col md:flex-row items-center md:items-start gap-8">
+      <!-- Foto -->
+      <div class="flex-shrink-0">
+        <img src="img/minha-foto.jpg" alt="Minha Foto"
+     class="w-60 h-60 object-cover rounded-lg shadow-lg border-4 border-blue-500">
+      </div>
+      <!-- Texto -->
+      <div class="text-center md:text-left max-w-xl">
+        <p class="text-lg text-gray-700 leading-relaxed mb-4">
+          Olá! Meu nome é <strong>Wilson Brazil</strong>  e eu sou um estudante do IFMS. 
+          Gosto de criar sites e sempre buscando aprender novas ferramentas 
+          e linguagens de programação.
+        </p>
+        <p class="text-lg text-gray-700 leading-relaxed">
+          Tenho interesse em áreas como desenvolvimento web, design e inovação digital. 
+          Meu objetivo é transformar ideias em soluções criativas e eficientes.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Habilidades -->
+  <section id="habilidades" class="bg-white py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-semibold text-center mb-8">Habilidades</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 text-center">
+        <div class="p-4 bg-blue-50 rounded-lg shadow hover:scale-105 transition">
+          <p class="font-medium">HTML</p>
+        </div>
+        <div class="p-4 bg-blue-50 rounded-lg shadow hover:scale-105 transition">
+          <p class="font-medium">CSS / Tailwind</p>
+        </div>
+        <div class="p-4 bg-blue-50 rounded-lg shadow hover:scale-105 transition">
+          <p class="font-medium">JavaScript</p>
+        </div>
+        <div class="p-4 bg-blue-50 rounded-lg shadow hover:scale-105 transition">
+          <p class="font-medium">Jogar Futebol</p>
+        </div>
+        <div class="p-4 bg-blue-50 rounded-lg shadow hover:scale-105 transition">
+          <p class="font-medium">Estudar</p>
+        </div>
+        <div class="p-4 bg-blue-50 rounded-lg shadow hover:scale-105 transition">
+          <p class="font-medium">Organização</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formação e Experiências -->
+  <section id="formacao" class="max-w-6xl mx-auto py-16 px-4">
+    <h2 class="text-3xl font-semibold text-center mb-8">Formação e Experiências</h2>
+    <div class="space-y-6">
+      <div class="bg-white rounded-xl shadow p-6">
+        <h3 class="text-xl font-semibold mb-2">Ensino Médio Técnico em Informática</h3>
+        <p class="text-gray-700">Estudante no <strong>IFMS</strong> — aprendendo desenvolvimento web e lógica de programação.</p>
+      </div>
+      <div class="bg-white rounded-xl shadow p-6">
+        <h3 class="text-xl font-semibold mb-2">Cursos e Projetos</h3>
+        <p class="text-gray-700">Realizei cursos de <strong>HTML, CSS e Tailwind</strong>. 
+        Desenvolvi projetos pessoais para praticar front-end e design.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projetos -->
+  <section id="projetos" class="bg-white py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-semibold text-center mb-8">Projetos</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-gray-50 rounded-xl shadow p-6 hover:shadow-lg transition">
+          <h3 class="text-xl font-semibold mb-2">🌐 Site Pessoal</h3>
+          <p class="text-gray-700 mb-3">
+            Página desenvolvida com HTML e Tailwind CSS, apresentando informações pessoais, 
+            habilidades e projetos.
+          </p>
+          <a href="https://github.com/wilsonbr22/Portfolio-de-Wilson" class="text-blue-600 hover:underline">Ver projeto</a>
+        </div>
+        <div class="bg-gray-50 rounded-xl shadow p-6 hover:shadow-lg transition">
+          <h3 class="text-xl font-semibold mb-2">📝 Calculadora de Bhaskara</h3>
+          <p class="text-gray-700 mb-3">
+            Projeto simples de uma calcuradora, focado em Bhaskara.
+          </p>
+          <a href="https://github.com/wilsonbr22/Calculadora-de-Bhaskara?tab=readme-ov-file#calculadora-de-bhaskara" class="text-blue-600 hover:underline">Ver projeto</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <footer id="contato" class="bg-blue-600 text-white py-10 text-center">
+    <h2 class="text-2xl font-semibold mb-4">Entre em Contato</h2>
+    <p class="mb-2">📧 <a href="mailto:wilson.brazil@estudante.ifms.edu.br" class="underline hover:text-gray-200">wilson.brazil@estudante.ifms.edu.br</a></p>
+    <p class="mb-2">💻 <a href="https://github.com/wilsonbr22" target="_blank" class="underline hover:text-gray-200">github.com/wilsonbr22</a></p>
+    <p>📲 <a href="https://www.instagram.com/wilsonbrzl_" target="_blank" class="underline hover:text-gray-200">@wilsonbrzl_</a></p>
+    <p class="mt-6 text-sm text-gray-200">© 2025 Wilson Brazil.</p>
+  </footer>
+
+</body>
+</html>
